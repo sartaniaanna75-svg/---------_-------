@@ -1,0 +1,44 @@
+/* Жёстко: ни одного зелёного оттенка на сайте */
+:root {
+  --forest: #e65c00 !important;
+  --forest-deep: #b83c00 !important;
+  --forest-muted: #ff8a2a !important;
+  --ember: #e65c00 !important;
+  --ember-deep: #b83c00 !important;
+  --ember-muted: #ff8a2a !important;
+}
+
+.header .logo,
+.header__phone {
+  color: #e65c00;
+}
+
+.stat,
+.hero__photo-frame,
+.hero__photo-badge,
+.hero__photo-clip {
+  background-color: #e65c00 !important;
+}
+
+.trust-bar,
+.footer,
+.hero__photo-clip {
+  background-color: #b83c00 !important;
+}
+
+.section--accent,
+#start {
+  background-color: #d44f00 !important;
+}
+
+.hero__photo-img {
+  filter: sepia(0.45) saturate(1.5) hue-rotate(-16deg) !important;
+}
+
+.masked-heading__source {
+  filter: brightness(0.2) contrast(1.9) saturate(1.05) !important;
+}
+
+.hero__prism {
+  filter: sepia(0.65) saturate(1.4) hue-rotate(-20deg) !important;
+}

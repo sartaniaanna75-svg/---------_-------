@@ -5,14 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="ИП Кебеков Е.С. — оптовая и розничная торговля продуктами питания и бытовой химией. Доставка по Краснодарскому краю.">
   <title>ИП Кебеков Е.С. — торговая компания</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="masked-heading.css">
-  <link rel="stylesheet" href="target-cursor.css">
-  <link rel="stylesheet" href="prism.css">
-  <link rel="stylesheet" href="reviews-stack.css">
+  <link rel="stylesheet" href="styles.css?v=black-title">
+  <link rel="stylesheet" href="masked-heading.css?v=black-title">
+  <link rel="stylesheet" href="target-cursor.css?v=force-orange">
+  <link rel="stylesheet" href="prism.css?v=force-orange">
+  <link rel="stylesheet" href="reviews-stack.css?v=force-orange">
+  <link rel="stylesheet" href="no-green.css?v=darker2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --forest: #e65c00 !important;
+      --forest-deep: #b83c00 !important;
+      --forest-muted: #ff8a2a !important;
+      --ember: #e65c00 !important;
+      --ember-deep: #b83c00 !important;
+      --ember-muted: #ff8a2a !important;
+    }
+    .stat,
+    .hero__photo-frame,
+    .hero__photo-badge {
+      background: #e65c00 !important;
+    }
+    .trust-bar,
+    .footer,
+    .hero__photo-clip {
+      background: #b83c00 !important;
+    }
+    .section--accent,
+    #start {
+      background: #d44f00 !important;
+    }
+  </style>
 </head>
 <body>
   <div class="grain" aria-hidden="true"></div>
@@ -47,7 +72,7 @@
       data-height="3.5"
       data-base-width="5.5"
       data-scale="3.6"
-      data-hue-shift="2.05"
+      data-hue-shift="0"
       data-color-frequency="0.9"
       data-noise="0.06"
       data-glow="0.9"
@@ -61,20 +86,7 @@
         <div class="hero__content">
           <p class="hero__label reveal">Торговая компания · Краснодарский край</p>
           <h1
-            class="masked-heading hero__title"
-            data-masked-heading
-            data-fill-scale="1.25"
-            data-parallax="26"
-            data-drift="18"
-            data-brightness="1.05"
-            data-saturation="1.08"
-            data-reveal="rise"
-            data-trigger="load"
-            data-duration="1.1"
-            data-stagger="0.09"
-            data-text-scale="0.092"
-            data-min-font="30"
-            data-max-font="64"
+            class="masked-heading hero__title is-fallback"
           >
             <span class="masked-heading__measure">
               <span class="masked-heading__word">Торговая<i class="masked-heading__baseline"></i></span>
@@ -101,7 +113,7 @@
             <span class="masked-heading__reveal">
               <span class="masked-heading__clip" style="clip-path: url(#hero-title-clip)">
                 <span class="masked-heading__media">
-                  <img class="masked-heading__source" src="Снимок.PNG" alt="" draggable="false">
+                  <img class="masked-heading__source" src="Снимок-orange.png" alt="" draggable="false">
                 </span>
               </span>
             </span>
@@ -120,7 +132,7 @@
               <div class="hero__photo-clip">
                 <img
                   class="hero__photo-img"
-                  src="Снимок.PNG"
+                  src="Снимок-orange.png"
                   alt="Склад продуктов питания и бытовой химии — ИП Кебеков Е.С."
                   width="1200"
                   height="800"
@@ -150,7 +162,7 @@
         </aside>
       </div>
     </div>
-    <div class="trust-bar" aria-label="Преимущества компании">
+    <div class="trust-bar" aria-label="Преимущества компании" style="background:#b83c00;color:#f7f1e6">
       <div class="trust-bar__track">
         <div class="trust-bar__marquee">
           <span>20+ лет на рынке</span>
@@ -286,15 +298,15 @@
           <p>Нам важно не создавать лишнюю сложность, а выстраивать понятное и долгосрочное сотрудничество.</p>
         </div>
         <div class="about__stats">
-          <div class="stat">
+          <div class="stat" style="background:#e65c00;color:#f7f1e6">
             <span class="stat__number js-counter" data-target="20" data-suffix="+">0+</span>
             <span class="stat__label">лет на рынке</span>
           </div>
-          <div class="stat">
+          <div class="stat" style="background:#e65c00;color:#f7f1e6">
             <span class="stat__number js-counter" data-target="4" data-suffix="">0</span>
             <span class="stat__label">направления работы</span>
           </div>
-          <div class="stat">
+          <div class="stat" style="background:#e65c00;color:#f7f1e6">
             <span class="stat__number js-counter" data-target="18" data-suffix="+">0+</span>
             <span class="stat__label">категорий товаров</span>
           </div>
@@ -364,7 +376,7 @@
   </section>
 
   <!-- 7. Как начать сотрудничество -->
-  <section class="section section--accent" id="start">
+  <section class="section section--accent" id="start" style="background:#d44f00;color:#f7f1e6">
     <div class="container">
       <div class="section__header section__header--light reveal">
         <span class="section__tag">06 — Старт</span>
@@ -602,7 +614,7 @@
                 <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.54-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
                 <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.54-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
                 <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.54-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
-                <svg viewBox="0 0 20 20" aria-hidden="true"><defs><linearGradient id="half-star"><stop offset="50%" stop-color="#c45c26"/><stop offset="50%" stop-color="#d6cfc4"/></linearGradient></defs><path fill="url(#half-star)" d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.54-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
+                <svg viewBox="0 0 20 20" aria-hidden="true"><defs><linearGradient id="half-star"><stop offset="50%" stop-color="#ff6b14"/><stop offset="50%" stop-color="#d6cfc4"/></linearGradient></defs><path fill="url(#half-star)" d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.162c.969 0 1.371 1.24.588 1.81l-3.37 2.448a1 1 0 00-.364 1.118l1.287 3.957c.3.921-.755 1.688-1.54 1.118l-3.37-2.448a1 1 0 00-1.175 0l-3.37 2.448c-.784.57-1.838-.197-1.54-1.118l1.287-3.957a1 1 0 00-.364-1.118L2.05 9.384c-.783-.57-.38-1.81.588-1.81h4.162a1 1 0 00.95-.69l1.286-3.957z"/></svg>
               </div>
               <blockquote class="reviews-stack__quote">«Поставки приходят регулярно, ассортимент понятный, вопросы решаются быстро.»</blockquote>
               <div class="reviews-stack__author">
@@ -754,7 +766,7 @@
     </div>
   </section>
 
-  <footer class="footer">
+  <footer class="footer" style="background:#b83c00">
     <div class="container footer__inner">
       <div class="footer__brand">
         <p class="logo">ИП Кебеков Е.С.</p>
@@ -875,9 +887,9 @@
   </script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="masked-heading.js"></script>
-  <script src="target-cursor.js"></script>
+  <script src="masked-heading.js?v=darker2"></script>
+  <script src="target-cursor.js?v=slow2"></script>
   <script src="reviews-stack.js"></script>
-  <script type="module" src="prism.js"></script>
+  <script type="module" src="prism.js?v=nogreen"></script>
 </body>
 </html>

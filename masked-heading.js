@@ -14,6 +14,7 @@
       parallax: Number(ds.parallax || 26),
       drift: Number(ds.drift || 18),
       brightness: Number(ds.brightness || 1),
+      contrast: Number(ds.contrast || 1),
       saturation: Number(ds.saturation || 1.05),
       grayscale: ds.grayscale === 'true',
       reveal: ds.reveal || 'rise',
@@ -63,7 +64,7 @@
         `${clamp(offset.y, -maxY, maxY).toFixed(2)}px, 0) scale(${settings.fillScale})`;
 
       media.style.filter =
-        `brightness(${settings.brightness}) saturate(${settings.saturation})` +
+        `brightness(${settings.brightness}) contrast(${settings.contrast}) saturate(${settings.saturation})` +
         (settings.grayscale ? ' grayscale(1)' : '');
     };
 

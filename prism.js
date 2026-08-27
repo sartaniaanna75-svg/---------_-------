@@ -1,6 +1,6 @@
 /**
  * Prism — vanilla JS адаптация React/ogl-компонента
- * Палитра: forest / wheat / terracotta через hueShift
+ * Палитра: жжёный апельсин / пшеница / терракота через hueShift
  */
 import { Renderer, Triangle, Program, Mesh } from 'https://cdn.jsdelivr.net/npm/ogl@1.0.10/+esm';
 
@@ -13,8 +13,8 @@ const BRAND_DEFAULTS = {
   noise: 0.06,
   transparent: true,
   scale: 3.6,
-  /* сдвиг в сторону зелёно-янтарных тонов сайта */
-  hueShift: 2.05,
+  /* только оранжево-янтарные тона */
+  hueShift: 0,
   colorFrequency: 0.9,
   hoverStrength: 2,
   inertia: 0.05,
@@ -216,8 +216,11 @@ function mountPrism(container, options = {}) {
         col = clamp(hueRotation(uHueShift) * col, 0.0, 1.0);
       }
 
-      /* лёгкий тёплый оттенок под cream/forest палитру */
-      col = mix(col, col * vec3(0.92, 1.0, 0.88), 0.22);
+      /* полностью убираем зелень: только оранж / янтарь / золото */
+      float energy = clamp((col.r + col.g * 0.45 + col.b * 0.15) / 1.15, 0.0, 1.0);
+      col = mix(vec3(0.78, 0.22, 0.02), vec3(1.0, 0.68, 0.16), energy);
+      col.g = min(col.g, col.r * 0.72);
+      col.b = min(col.b, col.r * 0.22);
 
       gl_FragColor = vec4(col, o.a);
     }

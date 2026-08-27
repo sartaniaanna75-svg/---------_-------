@@ -13,7 +13,7 @@
   text-align: left;
   text-wrap: balance;
   -webkit-font-smoothing: antialiased;
-  color: var(--ink);
+  color: #000;
 }
 
 .masked-heading__measure {
@@ -64,20 +64,31 @@
   will-change: transform, filter;
 }
 
+.masked-heading__media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: #1a120c;
+  mix-blend-mode: multiply;
+  opacity: 0.72;
+  pointer-events: none;
+}
+
 .masked-heading__source {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 35%;
+  object-position: center 55%;
   user-select: none;
   -webkit-user-drag: none;
+  filter: brightness(0.22) contrast(1.85) saturate(1.05);
 }
 
 /* Fallback, если JS/GSAP не загрузились */
 .no-js .masked-heading__measure,
 .masked-heading.is-fallback .masked-heading__measure {
-  color: var(--ink);
+  color: #000;
 }
 
 .no-js .masked-heading__reveal,

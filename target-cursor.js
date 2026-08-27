@@ -9,10 +9,11 @@
     targetSelector: '.cursor-target, a, button, .btn, summary, .card, .hero-card, .step, .delivery-card, .review, .stat, .logo, .header__phone, .form__radios label, .assortment__list li, .vacancy-list li',
     spinDuration: 2,
     hideDefaultCursor: true,
-    hoverDuration: 0.2,
+    hoverDuration: 0.35,
+    moveDuration: 1.2,
     parallaxOn: true,
     cursorColor: '#f5f0e6',
-    cursorColorOnTarget: '#c45c26',
+    cursorColorOnTarget: '#ff6b14',
     borderWidth: 3,
     cornerSize: 12
   };
@@ -64,6 +65,7 @@
       spinDuration,
       hideDefaultCursor,
       hoverDuration,
+      moveDuration,
       parallaxOn,
       cursorColor,
       cursorColorOnTarget,
@@ -107,8 +109,9 @@
       gsap.to(cursor, {
         x: x - offsetX,
         y: y - offsetY,
-        duration: 0.1,
-        ease: 'power3.out'
+        duration: moveDuration,
+        ease: 'power2.out',
+        overwrite: 'auto'
       });
     };
 
@@ -151,7 +154,7 @@
         const targetY = targetCornerPositions[i].y - cursorY;
         const finalX = currentX + (targetX - currentX) * strength;
         const finalY = currentY + (targetY - currentY) * strength;
-        const duration = strength >= 0.99 ? (parallaxOn ? 0.2 : 0) : 0.05;
+        const duration = strength >= 0.99 ? (parallaxOn ? 0.45 : 0) : 0.12;
 
         gsap.to(corner, {
           x: finalX,
